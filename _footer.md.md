@@ -1,4 +1,4 @@
-This material, according to authorship determined by each page's revision history, is licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
+Content of this page, according to authorship determined by its revision history, is licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
 
 This entire Wiki will be copied to https://github.com/cardano-foundation/CIPs/wiki as soon as it passes initial review (for Wiki _creation_: not necessarily to serve as a complete Wiki).
 
