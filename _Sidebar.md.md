@@ -1,5 +1,1 @@
-These don't really create "sidebars" but rather tack on some entries to the alphabetically sorted "navigation" menu.
-
-Q: are these "sidebars" themselves sorted alphabetically by title?
-Q: can I have more than one?
-Q: how to the headers look?
+Click **Pages** above to see the Wiki section titles (if they're not already expanded).
