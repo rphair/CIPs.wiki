@@ -1,1 +1,1 @@
-Click **Pages** above to see the Wiki section titles (if they're not already expanded).
+Click **Pages** ⬆️ to see the Wiki section titles (if they're not already expanded).
