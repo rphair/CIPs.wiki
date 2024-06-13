@@ -1,4 +1,5 @@
-### Footer title
+Content will be posted to https://github.com/cardano-foundation/CIPs/wiki as soon as it passes initial review (for Wiki _creation_: not necessarily to serve as a complete Wiki).
 
-Does it appear on every page?
-Does it appear on the "sidebar" pages?
+During this period, post content suggestions to https://github.com/cardano-foundation/CIPs/issues/793.
+
+After this period, create an [issue](https://github.com/cardano-foundation/CIPs/issues) or [discussion](https://github.com/cardano-foundation/CIPs/discussions) if you have content suggestions for the CIP Wiki.
