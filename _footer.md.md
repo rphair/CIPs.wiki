@@ -1,4 +1,4 @@
-Content will be posted to https://github.com/cardano-foundation/CIPs/wiki as soon as it passes initial review (for Wiki _creation_: not necessarily to serve as a complete Wiki).
+Content will be copied to https://github.com/cardano-foundation/CIPs/wiki as soon as it passes initial review (for Wiki _creation_: not necessarily to serve as a complete Wiki).
 
 During this period, post content suggestions to https://github.com/cardano-foundation/CIPs/issues/793.
 
