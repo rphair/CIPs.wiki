@@ -10,6 +10,6 @@ This should always be considered a living document: if readers of any category b
 
 ## Major sections
 
-Readers are encouraged to read all material up through the level of your involvement: skipping any subtopics that might not be relevant to you.  More detailed topics will be given longer index numbers in the title, visible in the Pages heading in the sidebar, branching from these major headings:
+Readers are encouraged to read all material up through the level of your involvement: skipping any subtopics that might not be relevant to you.  More detailed topics will be given longer index numbers in the title, visible under the **Pages** heading in the sidebar, branching from these major headings:
 
 ### [1. CIPs for Community Members](https://github.com/rphair/CIPs/wiki/1.-CIPs-for-Community-Members)
