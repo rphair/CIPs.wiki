@@ -10,7 +10,7 @@ This should always be considered a living document: if readers of any category b
 
 ## Major sections
 
-Readers are encouraged to read all material up through the level of your involvement: skipping any subtopics that might not be relevant to you.  More detailed topics will be given longer index numbers in the title, visible under the **Pages** heading in the sidebar, branching from these major headings:
+Readers are encouraged to read all material up through the level of your involvement: skipping any subtopics that might not be relevant to you.  More detailed topics will be given longer index numbers in the title, visible under the **▶ Pages** heading in the sidebar, branching from these major headings:
 
 > ℹ️ Selecting the ▼ symbol on any article in the sidebar will show links to all of its own headings.
 
