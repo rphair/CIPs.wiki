@@ -1,4 +1,4 @@
-Content of this page, according to authorship determined by its revision history, is licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
+Content of this page, according to authorship originally established by its revision history, is licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
 
 ***
 
