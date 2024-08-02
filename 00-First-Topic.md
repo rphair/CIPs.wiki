@@ -1,1 +1,0 @@
-Major content outline ("mega menu") encompassing content suggestions of https://github.com/cardano-foundation/CIPs/issues/793.
