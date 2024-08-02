@@ -12,4 +12,12 @@ This should always be considered a living document: if readers of any category b
 
 Readers are encouraged to read all material up through the level of your involvement: skipping any subtopics that might not be relevant to you.  More detailed topics will be given longer index numbers in the title, visible under the **Pages** heading in the sidebar, branching from these major headings:
 
+> ℹ️ Selecting the ▼ symbol on any article in the sidebar will show links to all of its own headings.
+
 ### [1. CIPs for Community Members](https://github.com/rphair/CIPs/wiki/1.-CIPs-for-Community-Members)
+
+### [2. CIPs for Reviewers](https://github.com/rphair/CIPs/wiki/2.-CIPs-for-Reviewers)
+
+### [3. CIPs for Authors](https://github.com/rphair/CIPs/wiki/3.-CIPs-for-Authors)
+
+### [4. CIPs for Editors](https://github.com/rphair/CIPs/wiki/4.-CIPs-for-Editors)
