@@ -6,7 +6,7 @@ The document [CIP-0001](https://github.com/cardano-foundation/CIPs/blob/master/C
 
 Three years from that beginning, the level of community interaction resulting from the CIP process has become more complex and widespread, so the current editors believe the quality of Cardano's standards process will benefit from a higher level description of the process beyond the bare technical requirements outlined in CIP-0001.
 
-This should always be considered a draft and a living document: if readers of any category believe the material needs to be corrected or extended, please file a [GitHub Issue](https://github.com/cardano-foundation/CIPs/issues) so editors can consider your correction.  Editors will also ensure proactively that this material remains up to date.
+This should always be considered a living document: if readers of any category believe the material needs to be corrected or extended, please file a [GitHub Issue](https://github.com/cardano-foundation/CIPs/issues) so editors can respond to your suggestion.  Editors will also ensure proactively that this material remains up to date.
 
 ## Major sections
 
