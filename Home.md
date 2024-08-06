@@ -14,7 +14,7 @@ Readers are encouraged to read all material up through the level of your involve
 
 > ℹ️ Selecting the ▼ symbol on any article in the sidebar will show links to all of its own headings.
 
-### [1. CIPs for the Community](https://github.com/rphair/CIPs/wiki/1.-CIPs-for-Community-Members)
+### [1. CIPs for the Community](https://github.com/rphair/CIPs/wiki/1.-CIPs-for-the-Community)
 
 ### [2. CIPs for Reviewers](https://github.com/rphair/CIPs/wiki/2.-CIPs-for-Reviewers)
 
