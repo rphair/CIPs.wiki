@@ -21,3 +21,9 @@ Readers are encouraged to read all material up through the level of your involve
 ### [3. CIPs for Authors](https://github.com/rphair/CIPs/wiki/3.-CIPs-for-Authors)
 
 ### [4. CIPs for Editors](https://github.com/rphair/CIPs/wiki/4.-CIPs-for-Editors)
+
+## Key links & resources
+
+[Discord: Cardano Improvement Proposals](https://discord.com/channels/971785110770831360/992011119872970762) (use [invitation link](https://discord.gg/J8sGdCuKhs) if not already a member), containing:
+- Discussions of working groups (wallets, metadata, query, other data structures & tooling)
+- Channel for biweekly CIP Meetings (video & screen sharing supported, but mainly voice is used)
