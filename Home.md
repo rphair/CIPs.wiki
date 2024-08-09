@@ -27,3 +27,5 @@ Readers are encouraged to read all material up through the level of your involve
 [Discord: Cardano Improvement Proposals](https://discord.com/channels/971785110770831360/992011119872970762) (use [invitation link](https://discord.gg/J8sGdCuKhs) if not already a member), containing:
 - Channel for biweekly CIP Meetings (video & screen sharing supported, but mainly voice is used)
 - Discussions & announcements of working groups (wallets, metadata, query, other data structures & tooling)
+
+Cardano Forum: [CIP Category](https://forum.cardano.org/c/developers/cips/122)
