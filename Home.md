@@ -24,7 +24,7 @@ Learn about CIP review expectations and characteristics of good CIPs: in support
 
 ### [3. CIPs for Editors](https://github.com/rphair/CIPs/wiki/3.-CIPs-for-Editors)
 
-This is a checklist of CIP editor responsibilities and subjective goals: for editors themselves, those interested in becoming editors, and anyone who just wants to learn more about the overall CIP process.
+This is a checklist of CIP editor responsibilities and subjective goals: for editors themselves, those interested in becoming editors, and anyone with a deeper interest in the overall CIP process.
 
 ## Key links & resources
 
