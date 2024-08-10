@@ -18,17 +18,13 @@ Readers are encouraged to read all material up through the level of your involve
 
 Start here to get an overview of the CIP process and to understand its importance in the development, economics, and governance of Cardano.
 
-### [2. CIPs for Reviewers](https://github.com/rphair/CIPs/wiki/2.-CIPs-for-Reviewers)
+### [2. CIPs for Reviewers & Authors](https://github.com/rphair/CIPs/wiki/2.-CIPs-for-Reviewers-&-Authors)
 
-Technical specialists interested in cooperating with the CIP process by assessing proposals are encouraged to read the background & recommendations here.
+Learn about CIP review expectations and characteristics of good CIPs: in support of helpful CIP reviews and compelling Cardano Improvement Proposals.  Continue through here if thinking of writing your own CIP.
 
-### [3. CIPs for Authors](https://github.com/rphair/CIPs/wiki/3.-CIPs-for-Authors)
+### [3. CIPs for Editors](https://github.com/rphair/CIPs/wiki/4.-CIPs-for-Editors)
 
-Please read through there for common suggestions (beyond CIP-0001 itself) for composition, submission, and review of your proposal: whether working on a CIP or just have an idea for one.
-
-### [4. CIPs for Editors](https://github.com/rphair/CIPs/wiki/4.-CIPs-for-Editors)
-
-This is a checklist of CIP editor responsibilities: for editors themselves, those interested in becoming editors, and those who just wish to learn more about the process.
+This is a checklist of CIP editor responsibilities and subjective goals: for editors themselves, those interested in becoming editors, and anyone who just wants to learn more about the overall CIP process.
 
 ## Key links & resources
 
