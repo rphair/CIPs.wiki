@@ -2,7 +2,9 @@
 
 ## Scope & target audience
 
-The document [CIP-0001](https://github.com/cardano-foundation/CIPs/blob/master/CIP-0001/README.md) was long considered the only necessary document to describe Cardano's standards process, and the history of the material in the [`cardano-foundation/CIPs`](https://github.com/cardano-foundation/CIPs) GitHub repository ([PRs](https://github.com/cardano-foundation/CIPs/pulls) and [Issues](https://github.com/cardano-foundation/CIPs/issues)) was deemed to contain all the knowledge CIP editors and community members would need to understand the CIP process, and by example to write and evaluate new CIPs.
+[Cardano Improvement Proposals (CIPs)](https://github.com/cardano-foundation/CIPs/blob/master/README.md) fulfil the same role for Cardano as the standards of other blockchains, including [BIPs for Bitcoin](https://github.com/bitcoin/bips/blob/master/README.mediawiki) and [EIPs for Ethereum](https://eips.ethereum.org/).  Their original and up-to-date specification is in the first CIP: [CIP-0001](https://github.com/cardano-foundation/CIPs/blob/master/CIP-0001/README.md).
+
+CIP-0001 was long considered the only necessary document to describe Cardano's standards process, and the history of the material in the [`cardano-foundation/CIPs`](https://github.com/cardano-foundation/CIPs) GitHub repository ([PRs](https://github.com/cardano-foundation/CIPs/pulls) and [Issues](https://github.com/cardano-foundation/CIPs/issues)) was deemed to contain all the knowledge CIP editors and community members would need to understand the CIP process, and by example to write and evaluate new CIPs.
 
 Three years from that beginning, the level of community interaction resulting from the CIP process has become more complex and widespread, so the current editors believe the quality of Cardano's standards process will benefit from a higher level description of the process beyond the bare technical requirements outlined in CIP-0001.
 
