@@ -1,1 +1,0 @@
-2024-08-09 - original content by [@rphair](https://github.com/rphair), including rewritten & reorganised passages from [_Cardano Improvement Proposals_ Medium article series](https://rxphair.medium.com/cardano-improvement-proposals-cips-introduction-from-an-insider-7b2f7cc94d01).
