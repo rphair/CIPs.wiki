@@ -16,15 +16,15 @@ Readers are encouraged to read all material up through the level of your involve
 
 > ℹ️ Expanding any article in the sidebar (clicking ▶ symbol) will show links to all of its own headings (under ▼ symbol)
 
-### [1. CIPs for the Community](https://github.com/rphair/CIPs/wiki/1.-CIPs-for-the-Community)
+### [[1. CIPs for the Community]]
 
 Start here to get an overview of the CIP process and to understand its importance in the development, economics, and governance of Cardano.
 
-### [2. CIPs for Reviewers & Authors](https://github.com/rphair/CIPs/wiki/2.-CIPs-for-Reviewers-&-Authors)
+### [[2. CIPs for Reviewers & Authors]]
 
 Learn about CIP review expectations and characteristics of good CIPs: in support of helpful CIP reviews and compelling Cardano Improvement Proposals.  Continue through here if thinking of writing your own CIP.
 
-### [3. CIPs for Editors](https://github.com/rphair/CIPs/wiki/3.-CIPs-for-Editors)
+### [[3. CIPs for Editors]]
 
 This is a checklist of CIP editor responsibilities and subjective goals: for editors themselves, those interested in becoming editors, and anyone with a deeper interest in the overall CIP process.
 
